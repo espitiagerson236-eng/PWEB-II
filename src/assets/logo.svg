@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100" height="100">
+  <!-- Fondo circular -->
+  <circle cx="100" cy="100" r="90" fill="#0f172a" />
+  
+  <!-- Icono de graduación/crecimiento tech -->
+  <path d="M100 45 L155 75 L100 105 L45 75 Z" fill="#38bdf8" />
+  <path d="M70 90 L70 125 C70 140 130 140 130 125 L130 90" fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round" />
+  <path d="M100 110 L140 150 M140 150 L120 150 M140 150 L140 130" fill="none" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
